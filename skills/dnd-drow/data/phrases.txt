@@ -1,0 +1,129 @@
+# українською | дроу | джерело: b книга, f мережевий словник, s Селфейн (виправлено), o наше
+== Вітання й прощання
+Вітаю | Vendui' | f
+Вітаю, чужинцю | Vendui', colnbluth | s
+Вітаю, чоловіче | Vendui', jaluk | s
+Вітаю, вельмишановна матроно | Vendui', malla ilharess | o
+Хто ти? | Vel'uss phuul dos? | o
+Мене звати… | Usstan tlun… | o
+Прощавай | Aluve' | f
+Хай береже тебе Лолс | Lloth kyorl dos | f
+Хай береже тебе Ейлістрея | Eilistraee kyorl dos | o
+Пам'ятай мою душу, коли я піду | Zha'linth ussta quortek vel'drav usstan orn alu | s
+== Розмова
+Так | Xas | f
+Ні | Nau | b
+Може бути | Xal | b
+Дякую тобі | Usstan bel'la dos | o
+Пробач мені | Nelgeth ussa | o
+Допоможи мені | Xxizz ussa | o
+Іди сюди | Doer ghil | o
+Що це? | Vel'bol zhah nindol? | o
+Де він? | Vel'klar zhah uk? | o
+Чому? | Vel'wal? | o
+Я не знаю | Usstan naut zhaun | o
+Я не розумію твоїх слів | Usstan naut zhaun dossta belzhaunilen | o
+Кажи правду | Belzhaun nau'ulnar | o
+Ти брешеш | Dos ulnar | o
+Я не ворог тобі | Usstan tlun naut dossta ogglin | o
+Я тебе чую | Usstan ven'kyorl dos | o
+Як забажаєш | Asanque | f
+== Накази
+Тихо, ховайся | Sssiks, z'hren | s
+Щезни в темряві | Velkyn dos! | s
+За мною | Rath'alu ussa | o
+Стій! | Kulg'hin! | o
+Чекай тут | Kyorl ghil | o
+Бережись! | Sarn! | b
+Стережи двері | Kyorl l'obsul | o
+Швидше! | Nizz'urne! | o
+Вставай! | Phor'il'cik! | o
+Назад! | Rath! | o
+Уперед! | Alust! | o
+Тікай! | Nizz'hin! | o
+Не руш! | Xuat mir! | o
+Мовчи | Venorsh | o
+Взяти їх! | Plynn nina! | o
+Живими! | Dro! | o
+Кидай зброю | Luth harl dossta sarol | o
+На коліна переді мною! | Harl'il'cik p'los ussa! | s
+Слухаю твій наказ | A'dos quarth! | f
+== Бій і погрози
+Темрява забере тебе! | Oloth plynn dos! | b
+Убити їх! | Elgg nina! | o
+Нападаємо! | Thalack! | o
+Засідка! | Thalack'vel! | o
+Ти помреш у муках, і я не прощу | Dos orn el wun jiv'undus, lueth usstan orn naut nelgeth | s
+Я приношу біль | Usstan belbau jiv'undus | s
+Ти моя жертва, і я заберу твою душу | Dos phuul ussta or'khel, lueth usstan orn plynn dossta quortek | s
+Ти лише пожива для темряви | Dos phuul maglust khaliizi whol l'oloth | s
+Прощення не буде, ти станеш іграшкою темряви | Nau nelgetha. Dos orn tlu jivvin'ol d'oloth | s
+Твоя тінь цінніша за твоє тіло | Dossta veldrin zhah alur taga dossta khel | s
+Ти навіть не знаєш, де помре твоя темрява | Dos naut zhaun vel'klar dossta oloth orn el | s
+Хто бачить твоє світло, той сліпий, як і ти | Vel'uss kyorle dossta ssussun zhah nau'sol saph dos | s
+Ти вже мертвий | Dos phuul nin elghinyrr | o
+Здавайся | Harl'il'cik | o
+Ніхто не прийде по тебе | Naukhel orn doer whol dos | o
+== Лайка
+Дурень! | Wael! | b
+Стерво! | Elg'caress! | b
+Боягуз! | Rath'arg! | f
+Брехун! | Uln'hyrr! | f
+Зрадник! | Og'elend! | f
+Лайно! | Iblith! | b
+Пішов ти! (дуже грубо) | Vith'os! | f
+Підлабузник | S'lurppuk | f
+Світло на твою голову! | Ssussun pholor dos! | f
+Дослід (так звав Селфейна брат) | Xal'ress | s
+== Друзі
+Друже мій | Ussta abbil | s
+Любий друже | Ssinssrigg'abbil | s
+Друже, я довіряю тобі | Abbil, usstan khal dos | s
+Маленький друже | Inlul abbil | s
+Маленька тінь | Inlul veldrin | s
+Моє маленьке диво | Ussta inlul faer | s
+Я знаю твою силу. Чекаю більшого | Usstan zhaun dossta z'ress. Usstan kyorl mzild | s
+Усе, що приходить, робить нас сильнішими | Rilbol nindel doere xune udossa zhennu | s
+Разом | Ul'naus | f
+Я поруч | Usstan tlun tu'suul dos | o
+== Кохання
+Я люблю тебе | Usstan ssinssrigg dos | o
+Моя любов | Ussta ssinssrigg | s
+Моє серце | Ussta xukuth | s
+Мій скарб | Ussta lothamin | s
+Королева мого серця | Valsharess d'ussta xukuth | s
+Ти станеш мені більше ніж другом | Dos orn tlu mzild taga ussta abbil | s
+Ти гарна, як зорі | Dos phuul ssin'urn saph fainnen | o
+== Торг
+Скільки золота? | Vel'mzil belaern? | o
+Покажи золото | Belbau belaern | o
+Я куплю це | Usstan orn bel'plynn nindol | o
+Угода? | Inthigg? | b
+Угода є угода | Inthigg zhah inthigg | o
+Забагато! | Mzilt mzil! | o
+Прибуток і насолода | Ssinssrigg lueth belaern | f
+== Дім і Лолс
+Слава Лолс | Lloth tlu malla | b
+Дім понад усе | Qu'ellar phor jal | o
+Матрона чекає | L'ilharess kyorle | o
+Матрони знають краще | Ilharessen zhaunil alurl | b
+Така воля Лолс | Nindol zhah l'elamshin d'Lloth | o
+Раби для клітки | Rothen whol kul'gobsula | o
+== Мудрість
+Будь-яка довіра дурна | Jal khaless zhah waela | b
+Темрява і друг, і ворог | Oloth zhah tuth abbil lueth ogglin | b
+Найкращий клинок невидимий | Lil alurl velve zhah lil velkyn uss | b
+Темрява мій єдиний друг | Oloth zhah ussta maglust abbil | s
+Я в злагоді з темрявою | Usstan tlun ul'naus xuil oloth | s
+Темрява береже мене | Oloth kyorle ussa | s
+Хто дивиться, часто сліпий | Mzil vel'uss kyorl phuul nau'sol | s
+Я прагну світла, але бачить мене лише темрява | Usstan ssrig'luin ssussun, jhal maglust oloth kyorle ussa | s
+Ти в тінях сильніший за того, хто у світлі | Dos ph'zhennu wun veldrin taga vel'uss zhah wun ssussun | s
+Де я зараз, там і помру | Vel'klar usstan tlun nin, gaer usstan orn el | s
+Те, що ми ховаємо, цінніше за те, що бачимо | Vel'bol udos z'hren zhah alur taga vel'bol udos kyorl | s
+== Ритуал від павучої отрути
+Павутина вже не в моїх руках | L'orbb'ol zhah naut nin wun ussta da'ren | s
+Твій страх іде від мене геть | Dossta kailorn alue tir dal ussa | s
+Я знаю: це не моє | Usstan zhaun: nindol zhah naut usst | s
+Батько світла веде мене крізь темряву | L'ilharn d'ssussun mrigge ussa naudal l'oloth | s
+Ми пам'ятаємо: твоя отрута мертва | Udos zha'linth: dossta elg'cahl zhah elghinyrr | s

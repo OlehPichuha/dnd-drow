@@ -1,0 +1,13 @@
+{
+  "name": "dnd-drow",
+  "owner": {
+    "name": "OlehPichuha"
+  },
+  "plugins": [
+    {
+      "name": "dnd-drow",
+      "source": "./",
+      "description": "Мова дроу: переклад в обидва боки, українське читання, імена, правила, письмо і шрифт Ilythiiri."
+    }
+  ]
+}
