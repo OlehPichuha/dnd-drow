@@ -267,14 +267,14 @@ function clause(src,cont,qm){
     if(ADV[n]){for(const w of ADV[n].split(' '))push(w,t,{prep:/^(wun|ulu)$/.test(w)});i++;continue}
     if(cont&&i===0&&n==='як'){push('saph',t,{e:EXW('saph')});i++;continue}
     if(cont&&i===0&&n==='що'&&!qm){push('nindel',t,{e:EXW('nindel')});i++;continue}
-    if(i===0&&noVerb&&QW.test(n)&&T.length>1){const r=look(t),p=SUBJ[nx(1)];push(r.w.w,t,{e:r.w,src:r.w.src});i++;if(/^(є|–)$/.test(nx(0)||''))i++;
+    if(i===0&&noVerb&&QW.test(n)&&T.length>1){const r=look(t),p=SUBJ[nx(1)];push(r.w.w,t,{e:r.w,src:r.w.src});i++;if(/^(є|\u2013)$/.test(nx(0)||''))i++;
       if(/^як/.test(n)&&!/^(це|цей|ця)$/.test(nx(0))){}else{push(p?cop[p[1]]:/^(мої|твої|наші|ваші|ці|ті|вони|всі)$/.test(nx(0))?'phuul':'zhah','є');verb=true;if(p){push(p[0],T[i].t);i++}}continue}
     if(OBJ[n]&&!((n==='у'||n==='в')&&0)&&!/^(треба|потрібно|слід)$/.test(nx(1)||'')&&!out.at(-1)?.prep){
       const b=T[i+1]&&look(T[i+1].t),pos=/^(його|її|їх)$/.test(n)&&b&&(b.k==='n'||b.k==='a')&&!isV(i+1);
       if(!pos&&vAhead(i+1)&&!(DAT[n]&&out.at(-1)?.e?.p==='v')){wait.push([OBJ[n],t]);i++;continue}}
     if(SUBJ[n]){const [w,p]=SUBJ[n];subj=p;push(w,t,{e:EXW(w)});i++;
       let j=i;if(nx(0)==='не')j++;
-      if(!later(j)&&T[j]){if(nx(0)==='не'){push(cop[p],'є');push('naut','не');i++}else if(nx(0)!=='—')push(cop[p],'є')}
+      if(!later(j)&&T[j]){if(nx(0)==='не'){push(cop[p],'є');push('naut','не');i++}else if(nx(0)!=='\u2014')push(cop[p],'є')}
       continue}
     if((n==='у'||n==='в')&&HAVE[nx(1)]&&/^(є|немає|нема|був|була|було|були|буде)$/.test(nx(2)||'')){const f=nx(2);push(HAVE[nx(1)],T[i+1].t);if(f==='буде')push('orn','знак майбутнього');push(f==='є'||f==='немає'||f==='нема'||f==='буде'?(/^(uk|il)$/.test(HAVE[nx(1)])&&f!=='буде'?'inbale':'inbal'):'inbalus','мати',{e:EXW('inbal')});if(f[0]==='н')push('nau','немає');verb=true;i+=3;continue}
     if(DAT[n]&&/^потрібн/.test(nx(1)||'')){push(DSUB[n],t);push('zhal','треба');push('inbal','мати');verb=true;i+=2;continue}
@@ -289,7 +289,7 @@ function clause(src,cont,qm){
     if(/^(був|була|було)$/.test(n)){if(neg)push('naut','не'),neg=false;push('zhahus',t);verb=be=true;i++;continue}
     if(n==='були'){push('zhahen',t);verb=be=true;i++;continue}
     if(n==='є'&&!out.length&&T[1]){push('gaer','там');push('zhah','є');verb=true;i++;continue}
-    if(n==='є'||n==='—'||n==='–'||n==='-'){if(out.length&&T[i+1]){push(cop[subj||'3s'],'є');verb=true}i++;if(nx(0)==='це')i++;continue}
+    if(n==='є'||n==='\u2014'||n==='\u2013'||n==='-'){if(out.length&&T[i+1]){push(cop[subj||'3s'],'є');verb=true}i++;if(nx(0)==='це')i++;continue}
     if(n==='будь'&&nx(1)==='ласка'){push('elamshinae','будь ласка',{e:EXW('elamshinae'),src:'f'});i+=2;continue}
     if(n==='будь'){push('tlu','будь');verb=be=true;i++;continue}
     if(/^(хай|нехай|би|б|ж|же|ось|ну|давай|лиш)$/.test(n)&&!(n==='б')){i++;continue}
@@ -341,8 +341,8 @@ const EXW=w=>words.find(x=>x.w===w);
 const word=t=>{const n=norm(t),p=SUBJ[n]?.[0]||OBJ[n];return p?EXW(p):look(t)?.w||null}; // будь-яка українська форма → слово
 function near(t){const a=norm(t);return STEM.filter(x=>x.s.length>2&&(a.startsWith(x.s.slice(0,3)))).slice(0,3).map(x=>x.w).filter((x,i,q)=>q.indexOf(x)===i)}
 function say(text){
-  const parts=text.replace(/\s+-\s+/g,' – ').split(/([.!?,;:]+)/),out=[];
-  for(let k=0;k<parts.length;k+=2){const toks=parts[k].match(/[а-яіїєґА-ЯІЇЄҐ0-9'’ʼ-]+|–/g);const p=(parts[k+1]||'').trim();
+  const parts=text.replace(/\s+-\s+/g,' \u2013 ').split(/([.!?,;:]+)/),out=[];
+  for(let k=0;k<parts.length;k+=2){const toks=parts[k].match(/[а-яіїєґА-ЯІЇЄҐ0-9'’ʼ-]+|\u2013/g);const p=(parts[k+1]||'').trim();
     if(toks)out.push(...clause(toks.map(x=>x.replace(/^['’-]+|['’-]+$/g,'')||x),k>0&&!/[.!?]/.test(parts[k-1]),/\?/.test(p)&&k===0));if(p&&out.length)out.at(-1).p=p}
   let s='',up=true;for(const g of out){let w=g.w;if(up&&!g.miss)w=w[0].toUpperCase()+w.slice(1);s+=(s?' ':'')+(g.miss?'['+g.ua+']':w)+(g.p||'');up=/[.!?]/.test(g.p||'')}
   for(const g of out)if(!g.e)g.e=EXW(g.w);

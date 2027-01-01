@@ -13,7 +13,7 @@
 //
 const fs=require('fs'),path=require('path'),{spawnSync}=require('child_process');
 // дані: у проєкті автора живі, без нього копія поруч, у data/ (її оновлює збірка)
-const LIVE=path.resolve(__dirname,'../../../..','61 Код і інструменти/drow'),PKG=!fs.existsSync(path.join(LIVE,'words.txt')),K=PKG?path.join(__dirname,'../data'):LIVE,rd=f=>fs.readFileSync(path.join(K,f),'utf8').replace(/\r/g,'');
+const LIVE=path.resolve(__dirname,'../../../..','99 Код і інструменти/drow'),PKG=!fs.existsSync(path.join(LIVE,'words.txt')),K=PKG?path.join(__dirname,'../data'):LIVE,rd=f=>fs.readFileSync(path.join(K,f),'utf8').replace(/\r/g,'');
 // налаштування: базові в settings.json, особисті в домашній теці, щоб оновлення скіла їх не стирало
 const SET0=JSON.parse(fs.readFileSync(path.join(__dirname,'../settings.json'),'utf8')),MY=path.join(require('os').homedir(),'.dnd-drow.json'),SET={...SET0,...(fs.existsSync(MY)?JSON.parse(fs.readFileSync(MY,'utf8')):{})};
 const own=l=>SET.слова_гравця!=='ні'||l[0]==='#'||(l.split('|')[2]||'').trim()!=='s';
